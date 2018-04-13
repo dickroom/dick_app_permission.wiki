@@ -19,7 +19,7 @@ You can also control which social websites you wish to share or upload.
  
 **Third party accounts**
 
-Our App Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
+HD Panorama Camera Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
 
 **Enforcement**
 
